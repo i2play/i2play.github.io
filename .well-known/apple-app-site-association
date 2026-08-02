@@ -2,14 +2,16 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["92VZM594KZ.com.sean.mihrab"],
+        "appIDs": [
+          "92VZM594KZ.com.sean.mihrab"
+        ],
         "components": [
           {
-            "/": "/khatm/*",
+            "/": "/mishkat/khatm/*",
             "comment": "Khatmah circle invites open the app straight into the circle."
           },
           {
-            "/": "/mosque/*",
+            "/": "/mishkat/mosque/*",
             "comment": "A shared mosque timetable, offered to the user to accept."
           }
         ]
